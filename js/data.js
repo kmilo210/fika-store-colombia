@@ -45,8 +45,8 @@ const PRODUCTS = [
   {
     id: "cuadro-foto-cancion-spotify",
     name: "Cuadro con Foto y Canción Spotify",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
 
     seoTitle: "Cuadro Foto y Canción Personalizada | Fika Store",
     seoDescription: "Dedica una canción a esa persona especial acompañada de su foto favorita. Diseño especial de 24 x 33 cm, fabricado en madera sintética y acrílico protector. Envíos a Colombia.",
@@ -55,232 +55,232 @@ const PRODUCTS = [
     images: [
       "images/Parejas/M1/1001_Ikea_M1.png",
       "images/Parejas/M4/1001_Ikea_M4.png",
-      "images/MedidasCuadroIkea.png"
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "Convierte una canción especial en un recuerdo único. Este cuadro personalizado combina tu foto favorita con la canción y artista que elijas, creando un detalle original y emotivo para regalar. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• Título de la canción y artista.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "Convierte una canción especial en un recuerdo único. Este cuadro personalizado combina tu foto favorita con la canción y artista que elijas, creando un detalle original y emotivo para regalar. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• Título de la canción y artista.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: true
   },
   {
     id: "1002",
     name: "Cuadro con Canción y Frase",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1002_Ikea_M1.png", "images/Parejas/M4/1002_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Haz de una canción y una foto un recuerdo inolvidable. Este cuadro personalizado combina tu fotografía favorita, la canción que elijas y una frase especial para crear un regalo único y emotivo. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• Título de la canción y artista.\n• 1 frase corta.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1002_Ikea_M1.png", "images/Parejas/M4/1002_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Haz de una canción y una foto un recuerdo inolvidable. Este cuadro personalizado combina tu fotografía favorita, la canción que elijas y una frase especial para crear un regalo único y emotivo. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• Título de la canción y artista.\n• 1 frase corta.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "cuadro-collage-corazon",
     name: "Cuadro Collage Corazón",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
 
     seoTitle: "Cuadro Collage Fotos Corazón | Fika Store",
     seoDescription: "Una recopilación de sus mejores momentos enmarcados en forma de corazón. Diseño especial de 24 x 33 cm, fabricado en madera sintética y acrílico protector. Envíos a Colombia.",
     
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1003_Ikea_M1.png", "images/Parejas/M4/1003_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un recuerdo lleno de momentos especiales. Este cuadro personalizado reúne hasta 16 de tus fotos favoritas, acompañadas de los nombres, una fecha importante y un mensaje corto para crear un detalle único y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 16 fotos.\n• Nombres.\n• Fecha especial.\n• 1 mensaje corto.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1003_Ikea_M1.png", "images/Parejas/M4/1003_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un recuerdo lleno de momentos especiales. Este cuadro personalizado reúne hasta 16 de tus fotos favoritas, acompañadas de los nombres, una fecha importante y un mensaje corto para crear un detalle único y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 16 fotos.\n• Nombres.\n• Fecha especial.\n• 1 mensaje corto.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: true
   },
   {
     id: "1004",
     name: "Cuadro Fecha + 3 Fotos",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1004_Ikea_M1.png", "images/Parejas/M4/1004_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle sencillo y lleno de significado para celebrar una fecha especial. Este cuadro personalizado combina tres fotografías con una fecha importante, creando un recuerdo único para conservar esos momentos para siempre. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 3 fotos.\n• Fecha especial.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1004_Ikea_M1.png", "images/Parejas/M4/1004_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle sencillo y lleno de significado para celebrar una fecha especial. Este cuadro personalizado combina tres fotografías con una fecha importante, creando un recuerdo único para conservar esos momentos para siempre. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 3 fotos.\n• Fecha especial.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1005",
     name: "Cuadro Fecha + 4 Fotos",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1005_Ikea_M1.png", "images/Parejas/M4/1005_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un recuerdo único para celebrar el amor y una fecha especial. Este cuadro personalizado reúne cuatro fotografías de la pareja, su fecha especial y sus nombres, creando un detalle romántico para conservar sus mejores momentos. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 4 fotos.\n• Fecha especial.\n• Nombres de la pareja.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1005_Ikea_M1.png", "images/Parejas/M4/1005_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un recuerdo único para celebrar el amor y una fecha especial. Este cuadro personalizado reúne cuatro fotografías de la pareja, su fecha especial y sus nombres, creando un detalle romántico para conservar sus mejores momentos. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 4 fotos.\n• Fecha especial.\n• Nombres de la pareja.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1006",
     name: "Cuadro Fecha + 8 Fotos",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1006_Ikea_M1.png", "images/Parejas/M4/1006_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Celebra su historia de amor con un recuerdo lleno de momentos especiales. Este cuadro personalizado reúne ocho fotografías, una fecha importante y un mensaje especial para crear un detalle romántico y único. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 8 fotos.\n• Fecha especial.\n• 1 mensaje.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1006_Ikea_M1.png", "images/Parejas/M4/1006_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Celebra su historia de amor con un recuerdo lleno de momentos especiales. Este cuadro personalizado reúne ocho fotografías, una fecha importante y un mensaje especial para crear un detalle romántico y único. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 8 fotos.\n• Fecha especial.\n• 1 mensaje.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1007",
     name: "Cuadro Iniciales + 3 Fotos",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1007_Ikea_M1.png", "images/Parejas/M4/1007_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle especial para celebrar una conexión única. Este cuadro personalizado combina tres fotografías con las iniciales de dos personas, creando un recuerdo sencillo, elegante y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 3 fotos.\n• 2 letras iniciales.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1007_Ikea_M1.png", "images/Parejas/M4/1007_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle especial para celebrar una conexión única. Este cuadro personalizado combina tres fotografías con las iniciales de dos personas, creando un recuerdo sencillo, elegante y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 3 fotos.\n• 2 letras iniciales.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1008",
     name: "Cuadro Buscador de Google",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1008_Ikea_M1.png", "images/Parejas/M4/1008_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un recuerdo personalizado inspirado en tus momentos más especiales. Este cuadro combina seis fotografías con un título único, creando un detalle original y emotivo para regalar a alguien especial. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 6 fotos.\n• 1 título.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1008_Ikea_M1.png", "images/Parejas/M4/1008_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un recuerdo personalizado inspirado en tus momentos más especiales. Este cuadro combina seis fotografías con un título único, creando un detalle original y emotivo para regalar a alguien especial. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 6 fotos.\n• 1 título.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1009",
     name: "Cuadro Calendario #1",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1009_Ikea_M1.png", "images/Parejas/M4/1009_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Haz de una fecha especial un recuerdo inolvidable. Este cuadro personalizado combina tu fotografía favorita con la fecha más importante para ti, resaltada en un diseño de calendario elegante y emotivo. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• 1 fecha especial.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1009_Ikea_M1.png", "images/Parejas/M4/1009_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Haz de una fecha especial un recuerdo inolvidable. Este cuadro personalizado combina tu fotografía favorita con la fecha más importante para ti, resaltada en un diseño de calendario elegante y emotivo. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• 1 fecha especial.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: true
   },
   {
     id: "1010",
     name: "Cuadro Calendario #2",
-    price: 42000,
+    price: 67000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1010_Ikea_M1.png", "images/Parejas/M4/1010_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Convierte una fecha especial en un recuerdo único para celebrar el amor. Este cuadro personalizado combina una fotografía especial, una fecha importante y una frase corta en un diseño elegante y emotivo. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• 1 fecha especial.\n• Nombres de la pareja.\n• 1 frase corta.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1010_Ikea_M1.png", "images/Parejas/M4/1010_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Convierte una fecha especial en un recuerdo único para celebrar el amor. Este cuadro personalizado combina una fotografía especial, una fecha importante y una frase corta en un diseño elegante y emotivo. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• 1 fecha especial.\n• Nombres de la pareja.\n• 1 frase corta.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1011",
     name: "Cuadro Collage Calendario",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1011_Ikea_M1.png", "images/Parejas/M4/1011_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Cuenta la historia de tu amor a través de tus recuerdos favoritos. Este cuadro personalizado reúne hasta 18 fotografías y una fecha especial, creando un collage único para recordar esos momentos que hacen parte de su historia. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 18 fotos.\n• 1 fecha especial.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1011_Ikea_M1.png", "images/Parejas/M4/1011_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Cuenta la historia de tu amor a través de tus recuerdos favoritos. Este cuadro personalizado reúne hasta 18 fotografías y una fecha especial, creando un collage único para recordar esos momentos que hacen parte de su historia. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 18 fotos.\n• 1 fecha especial.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1012",
     name: "Cuadro Collage Canción",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1012_Ikea_M1.png", "images/Parejas/M4/1012_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle lleno de recuerdos y música para celebrar el amor. Este cuadro personalizado reúne hasta 16 fotografías, los nombres de la pareja y la canción que quieren dedicar, creando un regalo único y especial. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 16 fotos.\n• Nombres de la pareja.\n• Título de la canción a dedicar.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1012_Ikea_M1.png", "images/Parejas/M4/1012_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle lleno de recuerdos y música para celebrar el amor. Este cuadro personalizado reúne hasta 16 fotografías, los nombres de la pareja y la canción que quieren dedicar, creando un regalo único y especial. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 16 fotos.\n• Nombres de la pareja.\n• Título de la canción a dedicar.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1013",
     name: "Cuadro Frase + 12 Fotos",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1013_Ikea_M1.png", "images/Parejas/M4/1013_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un recuerdo lleno de momentos especiales para celebrar a esa persona que llegó para mejorar tu vida. Este cuadro personalizado reúne hasta 12 fotografías y un mensaje corto, creando un regalo único y lleno de amor. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 12 fotos.\n• 1 mensaje corto.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1013_Ikea_M1.png", "images/Parejas/M4/1013_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un recuerdo lleno de momentos especiales para celebrar a esa persona que llegó para mejorar tu vida. Este cuadro personalizado reúne hasta 12 fotografías y un mensaje corto, creando un regalo único y lleno de amor. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 12 fotos.\n• 1 mensaje corto.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1014",
     name: "Cuadro Infinito Calendario",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1014_Ikea_M1.png", "images/Parejas/M4/1014_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Celebra el amor con un recuerdo lleno de momentos especiales. Este cuadro personalizado reúne ocho fotografías, los nombres de la pareja, una fecha importante y una frase corta, creando un regalo único y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 8 fotos.\n• Los dos nombres.\n• 1 fecha especial.\n• 1 frase corta.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1014_Ikea_M1.png", "images/Parejas/M4/1014_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Celebra el amor con un recuerdo lleno de momentos especiales. Este cuadro personalizado reúne ocho fotografías, los nombres de la pareja, una fecha importante y una frase corta, creando un regalo único y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 8 fotos.\n• Los dos nombres.\n• 1 fecha especial.\n• 1 frase corta.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1015",
     name: "Cuadro InstaLove con Fotos",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1015_Ikea_M1.png", "images/Parejas/M4/1015_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un pedacito de su propio InstaLove. Este cuadro personalizado recrea el estilo de un perfil de Instagram para convertir sus recuerdos y su historia de amor en un detalle único y original. ❤️📱\n\n📸 Para personalizarlo necesitamos:\n\n• 7 fotos.\n• 1 fecha especial.\n• Nombres de la pareja \n• Tiempo que lleva la relación.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1015_Ikea_M1.png", "images/Parejas/M4/1015_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un pedacito de su propio InstaLove. Este cuadro personalizado recrea el estilo de un perfil de Instagram para convertir sus recuerdos y su historia de amor en un detalle único y original. ❤️📱\n\n📸 Para personalizarlo necesitamos:\n\n• 7 fotos.\n• 1 fecha especial.\n• Nombres de la pareja \n• Tiempo que lleva la relación.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1016",
     name: "Cuadro Superhéroes de Amor",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1016_Ikea_M1.png", "images/Parejas/M4/1016_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un amor digno de una historia de superhéroes. Este cuadro personalizado combina tus mejores recuerdos con un diseño inspirado en Marvel, creando un regalo original para celebrar un amor que puede con todo. ❤️🦸‍♂️🦸‍♀️\n\n📸 Para personalizarlo necesitamos:\n\n• 8 fotos.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1016_Ikea_M1.png", "images/Parejas/M4/1016_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un amor digno de una historia de superhéroes. Este cuadro personalizado combina tus mejores recuerdos con un diseño inspirado en Marvel, creando un regalo original para celebrar un amor que puede con todo. ❤️🦸‍♂️🦸‍♀️\n\n📸 Para personalizarlo necesitamos:\n\n• 8 fotos.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: false
   },
   {
     id: "1017",
     name: "Cuadro Mensaje + 3 Fotos",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1017_Ikea_M1.png", "images/Parejas/M4/1017_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un recuerdo para celebrar una historia de amor y todos los momentos que han compartido. Este cuadro personalizado combina tus fotografías favoritas con un mensaje especial y una fecha importante, creando un regalo romántico y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 3 fotos.\n• 1 mensaje.\n• 1 fecha especial.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1017_Ikea_M1.png", "images/Parejas/M4/1017_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un recuerdo para celebrar una historia de amor y todos los momentos que han compartido. Este cuadro personalizado combina tus fotografías favoritas con un mensaje especial y una fecha importante, creando un regalo romántico y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 3 fotos.\n• 1 mensaje.\n• 1 fecha especial.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1018",
     name: "Cuadro Noticia de Amor",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1018_Ikea_M1.png", "images/Parejas/M4/1018_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Una noticia de amor que merece ser contada. Este cuadro personalizado presenta su historia como una portada especial, combinando sus mejores recuerdos, creando un detalle romántico y único. ❤️📰\n\n📸 Para personalizarlo necesitamos:\n\n• 2 fotos.\n• Nombres de la pareja.\n• 1 fecha especial.\n• 1 canción para dedicar.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1018_Ikea_M1.png", "images/Parejas/M4/1018_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Una noticia de amor que merece ser contada. Este cuadro personalizado presenta su historia como una portada especial, combinando sus mejores recuerdos, creando un detalle romántico y único. ❤️📰\n\n📸 Para personalizarlo necesitamos:\n\n• 2 fotos.\n• Nombres de la pareja.\n• 1 fecha especial.\n• 1 canción para dedicar.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: true
   },
   {
     id: "1019",
     name: "Cuadro Significado de Amor",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1019_Ikea_M1.png", "images/Parejas/M4/1019_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un diseño elegante para convertir sus mejores recuerdos en una historia de amor. Este cuadro personalizado reúne nueve fotografías y un mensaje especial que puedes cambiar para hacerlo completamente único. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 9 fotos.\n• 1 mensaje personalizado.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1019_Ikea_M1.png", "images/Parejas/M4/1019_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un diseño elegante para convertir sus mejores recuerdos en una historia de amor. Este cuadro personalizado reúne nueve fotografías y un mensaje especial que puedes cambiar para hacerlo completamente único. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 9 fotos.\n• 1 mensaje personalizado.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1020",
     name: "Cuadro Corazón + Canción Spotify",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1020_Ikea_M1.png", "images/Parejas/M4/1020_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Un recuerdo lleno de amor, fotografías y música. Este cuadro personalizado reúne los mejores momentos de la pareja junto con una canción para dedicar, creando un detalle único y romántico. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 16 fotos.\n• Nombres de la pareja.\n• 1 fecha especial.\n• 1 canción para dedicar.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1020_Ikea_M1.png", "images/Parejas/M4/1020_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un recuerdo lleno de amor, fotografías y música. Este cuadro personalizado reúne los mejores momentos de la pareja junto con una canción para dedicar, creando un detalle único y romántico. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 16 fotos.\n• Nombres de la pareja.\n• 1 fecha especial.\n• 1 canción para dedicar.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "1021",
     name: "Cuadro Estilo Netflix",
-    price: 42000,
-    salePrice: 34000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1021_Ikea_M1.png", "images/Parejas/M4/1021_Ikea_M4.png", "images/MedidasCuadroIkea.png"],
-    description: "Convierte su historia de amor en una producción digna de Netflix. Este cuadro personalizado recrea el estilo de una plataforma de streaming, combinando sus fotografías, nombres y un mensaje especial para crear un regalo original y único. ❤️🎬\n\n📸 Para personalizarlo necesitamos:\n\n• 7 fotos.\n• Nombres de la pareja.\n• 1 mensaje.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Parejas/M1/1021_Ikea_M1.png", "images/Parejas/M4/1021_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Convierte su historia de amor en una producción digna de Netflix. Este cuadro personalizado recrea el estilo de una plataforma de streaming, combinando sus fotografías, nombres y un mensaje especial para crear un regalo original y único. ❤️🎬\n\n📸 Para personalizarlo necesitamos:\n\n• 7 fotos.\n• Nombres de la pareja.\n• 1 mensaje.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
@@ -295,153 +295,167 @@ const PRODUCTS = [
     id: "mama-01",
     name: "Cuadro Para Mamá REF-01",
     
-    price: 42000,
+    price: 67000,
     seoTitle: "Cuadro personalizado para mamá con foto | Fika Store",
     seoDescription: "Regala a mamá un cuadro personalizado con su foto y nombre. Diseño especial de 24 x 33 cm, fabricado en madera sintética y acrílico protector. Envíos a Colombia.",
     
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_01_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 1 Foto.\n• Nombre de la mamá \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_01_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 1 Foto.\n• Nombre de la mamá \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-02",
     name: "Cuadro Para Mamá REF-02",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_02_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_02_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-03",
     name: "Cuadro Para Mamá REF-03",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_03_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 9 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_03_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 9 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-04",
     name: "Cuadro Para Mamá REF-04",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_04_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 9 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_04_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 9 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-05",
     name: "Cuadro Para Mamá REF-05",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_05_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_05_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-06",
     name: "Cuadro Para Mamá REF-06",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_06_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 9 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_06_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 9 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-07",
     name: "Cuadro Para Mamá REF-07",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_07_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 1 Foto. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_07_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 1 Foto. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-08",
     name: "Cuadro Para Mamá REF-08",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_08_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 6 Fotos.\n• Nombre de la mamá \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_08_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 6 Fotos.\n• Nombre de la mamá \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-09",
     name: "Cuadro Para Mamá REF-09",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_09_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 6 Fotos.\n• Nombre de la mamá \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_09_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 6 Fotos.\n• Nombre de la mamá \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-10",
     name: "Cuadro Para Mamá REF-10",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_10_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 3 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_10_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 3 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-11",
     name: "Cuadro Para Mamá REF-11",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_11_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 8 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_11_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 8 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-12",
     name: "Cuadro Para Mamá REF-12",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_12_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 5 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_12_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 5 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-13",
     name: "Cuadro Para Mamá REF-13",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_14_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_14_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-14",
     name: "Cuadro Para Mamá REF-14",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_15_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 11 Fotos. \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_15_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 11 Fotos. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "mama-15",
     name: "Cuadro Para Mamá REF-15",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-mama",
-    images: ["images/Mamá/M3/Mamá_16_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 6 Fotos.\n• Mensaje Personalizado \n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Mamá/M3/Mamá_16_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle hecho para celebrar a mamá y agradecerle por todo su amor. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 6 Fotos.\n• Mensaje Personalizado \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
@@ -454,30 +468,30 @@ const PRODUCTS = [
   {
     id: "diploma-mama-01",
     name: "Diploma a la Mejor Mamá",
-    price: 42000,
+    price: 55000,
     category: "cuadros-diplomas",
-    images: ["images/Diplomas/Diploma_Mamá_1.png", "images/MedidasCuadroIkea.png"],
-    description: "Porque mamá merece un reconocimiento por todo lo que hace. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• Nombre de la mamá. \n• Nombre de quien entrega el diploma.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Diplomas/Diploma_Mamá_1.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Porque mamá merece un reconocimiento por todo lo que hace. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• Nombre de la mamá. \n• Nombre de quien entrega el diploma.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "diploma-mama-02",
     name: "Diploma Reconocimiento Mamá",
-    price: 42000,
+    price: 55000,
     category: "cuadros-diplomas",
-    images: ["images/Diplomas/Diploma_Mamá_2.png", "images/MedidasCuadroIkea.png"],
-    description: "Porque mamá merece un reconocimiento por todo lo que hace. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• Nombre de la mamá.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Diplomas/Diploma_Mamá_2.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Porque mamá merece un reconocimiento por todo lo que hace. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• Nombre de la mamá.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "diploma-mama-foto",
     name: "Diploma Mejor Mamá con Foto",
-    price: 42000,
+    price: 55000,
     category: "cuadros-diplomas",
-    images: ["images/Diplomas/Diploma_Mamá_Foto.png", "images/MedidasCuadroIkea.png"],
-    description: "Porque mamá merece un reconocimiento por todo lo que hace. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• Nombre de la mamá.\n• 1 foto.\n• Nombre de quien entrega el diploma.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Diplomas/Diploma_Mamá_Foto.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Porque mamá merece un reconocimiento por todo lo que hace. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• Nombre de la mamá.\n• 1 foto.\n• Nombre de quien entrega el diploma.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
@@ -491,60 +505,66 @@ const PRODUCTS = [
   {
     id: "papa-01",
     name: "Cuadro Para Papá REF-01",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-papa",
-    images: ["images/Papá/M3/Papá_01_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 3 Fotos.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Papá/M3/Papá_01_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 3 Fotos.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "papa-02",
     name: "Cuadro Para Papá REF-02",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-papa",
-    images: ["images/Papá/M3/Papá_02_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Papá/M3/Papá_02_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "papa-03",
     name: "Cuadro Para Papá REF-03",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-papa",
-    images: ["images/Papá/M3/Papá_03_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Papá/M3/Papá_03_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 4 Fotos.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "papa-04",
     name: "Cuadro Para Papá REF-04",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-papa",
-    images: ["images/Papá/M3/Papá_04_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 9 Fotos.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Papá/M3/Papá_04_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 9 Fotos.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "papa-05",
     name: "Cuadro Para Papá REF-05",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-papa",
-    images: ["images/Papá/M3/Papá_05_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 12 Fotos.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Papá/M3/Papá_05_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 12 Fotos.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
   {
     id: "papa-06",
     name: "Cuadro Para Papá REF-06",
-    price: 42000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-papa",
-    images: ["images/Papá/M3/Papá_06_M3.png", "images/MedidasCuadroIkea.png"],
-    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 6 Fotos.\n\n📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    images: ["images/Papá/M3/Papá_06_M3.png", "images/MedidasCuadroIkea_23_32.png"],
+    description: "Un detalle especial para celebrar a papá y agradecerle por todo su amor, apoyo y enseñanzas. ❤️ \n\n📸 Para personalizarlo necesitamos:\n\n• 6 Fotos.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
   },
@@ -557,392 +577,392 @@ const PRODUCTS = [
   {
     id: "cuadro-1989-ts",
     name: "Cuadro 1989 (TS)",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/1989_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/1989_Ikea_M5.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-5202-duki",
     name: "Cuadro 5202 - Duki",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/5202_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/5202_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-ameri",
     name: "Cuadro Ameri",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/Ameri_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/Ameri_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-astroworld",
     name: "Cuadro Astroworld",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/Astroworld_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/Astroworld_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-cosa-nuestra",
     name: "Cuadro Cosa Nuestra",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/CosaNuestra_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/CosaNuestra_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-vida-muerte",
     name: "Cuadro Vida Muerte",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/VidaMuerte_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/VidaMuerte_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: false
   },
   {
     id: "cuadro-dangerous",
     name: "Cuadro Dangerous",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/Dangerous_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/Dangerous_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-dtmf-bad-bunny",
     name: "Cuadro DTMF - Bad Bunny",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/DTMF_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/DTMF_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-en-dormir-sin-madrid",
     name: "Cuadro En Dormir Sin Madrid",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/EnDormirSinMadrid_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/EnDormirSinMadrid_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-short-n-sweet",
     name: "Cuadro Short N Sweet",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/ShortNSweet_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/ShortNSweet_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-estado-de-enlace",
     name: "Cuadro Estado De Enlace",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/EstadoDeEnlace_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/EstadoDeEnlace_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-eternal-sunshine",
     name: "Cuadro Eternal Sunshine",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/EternalSunshine_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/EternalSunshine_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-Ferxxocalipsis",
     name: "Cuadro Ferxxocalipsis",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/Ferxxocalipsis_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/Ferxxocalipsis_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-ferxxo-sky-las-9",
     name: "Cuadro Las 9 de Ferxxo y Sky",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/FerxxoSky_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/FerxxoSky_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-flak-daniels",
     name: "Cuadro Flak Daniel's",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/FlakDaniels_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/FlakDaniels_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-four-deluxe",
     name: "Cuadro Four Deluxe",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/FourDeluxe_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/FourDeluxe_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-hit-me-hard-and-soft",
     name: "Cuadro Hit Me Hard and Soft",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/HitMe_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/HitMe_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-hot-space",
     name: "Cuadro Hot Space",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/HotSpace_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/HotSpace_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-inter-shibuya",
     name: "Cuadro Inter Shibuya",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/Intershibuya_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/Intershibuya_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-l3tra-2",
     name: "Cuadro L3TRA 2",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/L3TRA2_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/L3TRA2_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-la-bomba-de-ziroshima",
     name: "Cuadro La Bomba de Ziroshima",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/LaBombaHiroshima_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/LaBombaHiroshima_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-la-nave-del-olvido",
     name: "Cuadro La Nave Del Olvido",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/LaNaveDelOlvido_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/LaNaveDelOlvido_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-la-nube-en-el-jardin",
     name: "Cuadro La Nube En El Jardin",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/LaNubeEnElJardin_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/LaNubeEnElJardin_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-las-leyendas-nunca-mueren",
     name: "Cuadro Las Leyendas Nunca Mueren",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/LasLeyendasNuncaMueren_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/LasLeyendasNuncaMueren_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-nadie-sabe-bad-bunny",
     name: "Cuadro Nadie sabe Lo que va a pasar mañana",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/NadieSabe_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/NadieSabe_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-nectar",
     name: "Cuadro Nectar",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/Nectar_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/Nectar_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-oscuro-extasis",
     name: "Cuadro Oscuro Extasis",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/OscuroExtasis_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/OscuroExtasis_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
   {
     id: "cuadro-dangerous",
     name: "Cuadro Dangerous",
-    price: 53000,
-    salePrice: 37000,
+    price: 67000,
+    salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M3/Dangerous_Ikea_M3.png",
-      "images/MedidasCuadroIkea.png"
+      "images/Albumes/M5/Dangerous_Ikea_M3.png",
+      "images/MedidasCuadroIkea_23_32.png"
     ],
-    description: "📏 Medidas: 24 × 33 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
