@@ -54,7 +54,6 @@ const PRODUCTS = [
     category: "cuadros-parejas",
     images: [
       "images/Parejas/M1/1001_Ikea_M1.png",
-      "images/Parejas/M4/1001_Ikea_M4.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "Convierte una canción especial en un recuerdo único. Este cuadro personalizado combina tu foto favorita con la canción y artista que elijas, creando un detalle original y emotivo para regalar. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• Título de la canción y artista.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -595,7 +594,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/5202_Ikea_M3.png",
+      "images/Albumes/M5/5202_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -609,7 +608,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/Ameri_Ikea_M3.png",
+      "images/Albumes/M5/Ameri_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -623,7 +622,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/Astroworld_Ikea_M3.png",
+      "images/Albumes/M5/Astroworld_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -637,7 +636,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/CosaNuestra_Ikea_M3.png",
+      "images/Albumes/M5/CosaNuestra_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -651,7 +650,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/VidaMuerte_Ikea_M3.png",
+      "images/Albumes/M5/VidaMuerte_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -665,7 +664,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/Dangerous_Ikea_M3.png",
+      "images/Albumes/M5/Dangerous_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -679,7 +678,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/DTMF_Ikea_M3.png",
+      "images/Albumes/M5/DTMF_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -693,7 +692,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/EnDormirSinMadrid_Ikea_M3.png",
+      "images/Albumes/M5/EnDormirSinMadrid_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -707,7 +706,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/ShortNSweet_Ikea_M3.png",
+      "images/Albumes/M5/ShortNSweet_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -721,7 +720,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/EstadoDeEnlace_Ikea_M3.png",
+      "images/Albumes/M5/EstadoDeEnlace_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -735,7 +734,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/EternalSunshine_Ikea_M3.png",
+      "images/Albumes/M5/EternalSunshine_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -749,7 +748,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/Ferxxocalipsis_Ikea_M3.png",
+      "images/Albumes/M5/Ferxxocalipsis_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -763,7 +762,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/FerxxoSky_Ikea_M3.png",
+      "images/Albumes/M5/FerxxoSky_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -777,7 +776,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/FlakDaniels_Ikea_M3.png",
+      "images/Albumes/M5/FlakDaniels_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -791,7 +790,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/FourDeluxe_Ikea_M3.png",
+      "images/Albumes/M5/FourDeluxe_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -805,7 +804,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/HitMe_Ikea_M3.png",
+      "images/Albumes/M5/HitMe_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -819,7 +818,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/HotSpace_Ikea_M3.png",
+      "images/Albumes/M5/HotSpace_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -833,7 +832,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/Intershibuya_Ikea_M3.png",
+      "images/Albumes/M5/Intershibuya_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -847,7 +846,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/L3TRA2_Ikea_M3.png",
+      "images/Albumes/M5/L3TRA2_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -861,7 +860,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/LaBombaHiroshima_Ikea_M3.png",
+      "images/Albumes/M5/LaBombaHiroshima_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -875,7 +874,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/LaNaveDelOlvido_Ikea_M3.png",
+      "images/Albumes/M5/LaNaveDelOlvido_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -889,7 +888,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/LaNubeEnElJardin_Ikea_M3.png",
+      "images/Albumes/M5/LaNubeEnElJardin_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -903,7 +902,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/LasLeyendasNuncaMueren_Ikea_M3.png",
+      "images/Albumes/M5/LasLeyendasNuncaMueren_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -917,7 +916,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/NadieSabe_Ikea_M3.png",
+      "images/Albumes/M5/NadieSabe_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -931,7 +930,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/Nectar_Ikea_M3.png",
+      "images/Albumes/M5/Nectar_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -945,7 +944,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/OscuroExtasis_Ikea_M3.png",
+      "images/Albumes/M5/OscuroExtasis_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -959,7 +958,7 @@ const PRODUCTS = [
     salePrice: 47000,
     category: "cuadros-albumes",
     images: [
-      "images/Albumes/M5/Dangerous_Ikea_M3.png",
+      "images/Albumes/M5/Dangerous_Ikea_M5.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
