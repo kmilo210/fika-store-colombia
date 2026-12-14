@@ -53,7 +53,7 @@ const PRODUCTS = [
     
     category: "cuadros-parejas",
     images: [
-      "images/Parejas/M1/1001_Ikea_M1.png",
+      "images/Parejas/M6/1001_Ikea_M6.png",
       "images/MedidasCuadroIkea_23_32.png"
     ],
     description: "Convierte una canción especial en un recuerdo único. Este cuadro personalizado combina tu foto favorita con la canción y artista que elijas, creando un detalle original y emotivo para regalar. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• Título de la canción y artista.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
@@ -66,7 +66,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1002_Ikea_M1.png", "images/Parejas/M4/1002_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1002_Ikea_M6.png", "images/Parejas/M4/1002_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Haz de una canción y una foto un recuerdo inolvidable. Este cuadro personalizado combina tu fotografía favorita, la canción que elijas y una frase especial para crear un regalo único y emotivo. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• Título de la canción y artista.\n• 1 frase corta.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -81,7 +81,7 @@ const PRODUCTS = [
     seoDescription: "Una recopilación de sus mejores momentos enmarcados en forma de corazón. Diseño especial de 24 x 33 cm, fabricado en madera sintética y acrílico protector. Envíos a Colombia.",
     
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1003_Ikea_M1.png", "images/Parejas/M4/1003_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1003_Ikea_M6.png", "images/Parejas/M4/1003_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un recuerdo lleno de momentos especiales. Este cuadro personalizado reúne hasta 16 de tus fotos favoritas, acompañadas de los nombres, una fecha importante y un mensaje corto para crear un detalle único y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 16 fotos.\n• Nombres.\n• Fecha especial.\n• 1 mensaje corto.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: true
@@ -92,7 +92,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1004_Ikea_M1.png", "images/Parejas/M4/1004_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1004_Ikea_M6.png", "images/Parejas/M4/1004_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un detalle sencillo y lleno de significado para celebrar una fecha especial. Este cuadro personalizado combina tres fotografías con una fecha importante, creando un recuerdo único para conservar esos momentos para siempre. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 3 fotos.\n• Fecha especial.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -103,7 +103,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1005_Ikea_M1.png", "images/Parejas/M4/1005_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1005_Ikea_M6.png", "images/Parejas/M4/1005_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un recuerdo único para celebrar el amor y una fecha especial. Este cuadro personalizado reúne cuatro fotografías de la pareja, su fecha especial y sus nombres, creando un detalle romántico para conservar sus mejores momentos. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 4 fotos.\n• Fecha especial.\n• Nombres de la pareja.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -114,7 +114,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1006_Ikea_M1.png", "images/Parejas/M4/1006_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1006_Ikea_M6.png", "images/Parejas/M4/1006_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Celebra su historia de amor con un recuerdo lleno de momentos especiales. Este cuadro personalizado reúne ocho fotografías, una fecha importante y un mensaje especial para crear un detalle romántico y único. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 8 fotos.\n• Fecha especial.\n• 1 mensaje.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -125,7 +125,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1007_Ikea_M1.png", "images/Parejas/M4/1007_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1007_Ikea_M6.png", "images/Parejas/M4/1007_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un detalle especial para celebrar una conexión única. Este cuadro personalizado combina tres fotografías con las iniciales de dos personas, creando un recuerdo sencillo, elegante y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 3 fotos.\n• 2 letras iniciales.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -136,7 +136,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1008_Ikea_M1.png", "images/Parejas/M4/1008_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1008_Ikea_M6.png", "images/Parejas/M4/1008_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un recuerdo personalizado inspirado en tus momentos más especiales. Este cuadro combina seis fotografías con un título único, creando un detalle original y emotivo para regalar a alguien especial. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 6 fotos.\n• 1 título.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -147,7 +147,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1009_Ikea_M1.png", "images/Parejas/M4/1009_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1009_Ikea_M6.png", "images/Parejas/M4/1009_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Haz de una fecha especial un recuerdo inolvidable. Este cuadro personalizado combina tu fotografía favorita con la fecha más importante para ti, resaltada en un diseño de calendario elegante y emotivo. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• 1 fecha especial.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: true
@@ -156,8 +156,9 @@ const PRODUCTS = [
     id: "1010",
     name: "Cuadro Calendario #2",
     price: 67000,
+    salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1010_Ikea_M1.png", "images/Parejas/M4/1010_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1010_Ikea_M6.png", "images/Parejas/M4/1010_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Convierte una fecha especial en un recuerdo único para celebrar el amor. Este cuadro personalizado combina una fotografía especial, una fecha importante y una frase corta en un diseño elegante y emotivo. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 1 foto.\n• 1 fecha especial.\n• Nombres de la pareja.\n• 1 frase corta.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -168,7 +169,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1011_Ikea_M1.png", "images/Parejas/M4/1011_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1011_Ikea_M6.png", "images/Parejas/M4/1011_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Cuenta la historia de tu amor a través de tus recuerdos favoritos. Este cuadro personalizado reúne hasta 18 fotografías y una fecha especial, creando un collage único para recordar esos momentos que hacen parte de su historia. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 18 fotos.\n• 1 fecha especial.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -179,7 +180,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1012_Ikea_M1.png", "images/Parejas/M4/1012_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1012_Ikea_M6.png", "images/Parejas/M4/1012_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un detalle lleno de recuerdos y música para celebrar el amor. Este cuadro personalizado reúne hasta 16 fotografías, los nombres de la pareja y la canción que quieren dedicar, creando un regalo único y especial. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 16 fotos.\n• Nombres de la pareja.\n• Título de la canción a dedicar.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -190,7 +191,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1013_Ikea_M1.png", "images/Parejas/M4/1013_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1013_Ikea_M6.png", "images/Parejas/M4/1013_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un recuerdo lleno de momentos especiales para celebrar a esa persona que llegó para mejorar tu vida. Este cuadro personalizado reúne hasta 12 fotografías y un mensaje corto, creando un regalo único y lleno de amor. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 12 fotos.\n• 1 mensaje corto.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -201,7 +202,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1014_Ikea_M1.png", "images/Parejas/M4/1014_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1014_Ikea_M6.png", "images/Parejas/M4/1014_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Celebra el amor con un recuerdo lleno de momentos especiales. Este cuadro personalizado reúne ocho fotografías, los nombres de la pareja, una fecha importante y una frase corta, creando un regalo único y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 8 fotos.\n• Los dos nombres.\n• 1 fecha especial.\n• 1 frase corta.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -212,7 +213,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1015_Ikea_M1.png", "images/Parejas/M4/1015_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1015_Ikea_M6.png", "images/Parejas/M4/1015_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un pedacito de su propio InstaLove. Este cuadro personalizado recrea el estilo de un perfil de Instagram para convertir sus recuerdos y su historia de amor en un detalle único y original. ❤️📱\n\n📸 Para personalizarlo necesitamos:\n\n• 7 fotos.\n• 1 fecha especial.\n• Nombres de la pareja \n• Tiempo que lleva la relación.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -223,7 +224,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1016_Ikea_M1.png", "images/Parejas/M4/1016_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1016_Ikea_M6.png", "images/Parejas/M4/1016_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un amor digno de una historia de superhéroes. Este cuadro personalizado combina tus mejores recuerdos con un diseño inspirado en Marvel, creando un regalo original para celebrar un amor que puede con todo. ❤️🦸‍♂️🦸‍♀️\n\n📸 Para personalizarlo necesitamos:\n\n• 8 fotos.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: false
@@ -234,7 +235,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1017_Ikea_M1.png", "images/Parejas/M4/1017_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1017_Ikea_M6.png", "images/Parejas/M4/1017_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un recuerdo para celebrar una historia de amor y todos los momentos que han compartido. Este cuadro personalizado combina tus fotografías favoritas con un mensaje especial y una fecha importante, creando un regalo romántico y lleno de significado. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 3 fotos.\n• 1 mensaje.\n• 1 fecha especial.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -245,7 +246,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1018_Ikea_M1.png", "images/Parejas/M4/1018_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1018_Ikea_M6.png", "images/Parejas/M4/1018_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Una noticia de amor que merece ser contada. Este cuadro personalizado presenta su historia como una portada especial, combinando sus mejores recuerdos, creando un detalle romántico y único. ❤️📰\n\n📸 Para personalizarlo necesitamos:\n\n• 2 fotos.\n• Nombres de la pareja.\n• 1 fecha especial.\n• 1 canción para dedicar.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: true,
     seo: true
@@ -256,7 +257,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1019_Ikea_M1.png", "images/Parejas/M4/1019_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1019_Ikea_M6.png", "images/Parejas/M4/1019_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un diseño elegante para convertir sus mejores recuerdos en una historia de amor. Este cuadro personalizado reúne nueve fotografías y un mensaje especial que puedes cambiar para hacerlo completamente único. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 9 fotos.\n• 1 mensaje personalizado.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -267,7 +268,7 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1020_Ikea_M1.png", "images/Parejas/M4/1020_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1020_Ikea_M6.png", "images/Parejas/M4/1020_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Un recuerdo lleno de amor, fotografías y música. Este cuadro personalizado reúne los mejores momentos de la pareja junto con una canción para dedicar, creando un detalle único y romántico. ❤️🎶\n\n📸 Para personalizarlo necesitamos:\n\n• Hasta 16 fotos.\n• Nombres de la pareja.\n• 1 fecha especial.\n• 1 canción para dedicar.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: true
@@ -278,8 +279,67 @@ const PRODUCTS = [
     price: 67000,
     salePrice: 47000,
     category: "cuadros-parejas",
-    images: ["images/Parejas/M1/1021_Ikea_M1.png", "images/Parejas/M4/1021_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
+    images: ["images/Parejas/M6/1021_Ikea_M6.png", "images/Parejas/M4/1021_Ikea_M4.png", "images/MedidasCuadroIkea_23_32.png"],
     description: "Convierte su historia de amor en una producción digna de Netflix. Este cuadro personalizado recrea el estilo de una plataforma de streaming, combinando sus fotografías, nombres y un mensaje especial para crear un regalo original y único. ❤️🎬\n\n📸 Para personalizarlo necesitamos:\n\n• 7 fotos.\n• Nombres de la pareja.\n• 1 mensaje.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    bestseller: false,
+    seo: false
+  },
+  {
+    id: "1022",
+    name: "Cuadro Collage Corazón Spotify",
+    price: 67000,
+    salePrice: 47000,
+    category: "cuadros-parejas",
+    images: ["images/Parejas/M6/1022_Ikea_M6.png",  "images/MedidasCuadroIkea_23_32.png"],
+    description: "Convierte su canción favorita en un recuerdo que podrán conservar para siempre. Este cuadro personalizado combina sus fotografías más especiales, incluyendo el nombre de su canción favorita y artista. ❤️🎵\n\n📸 Para personalizarlo necesitamos:\n\n• 16 fotos.\n• Nombres de la pareja.\n• Nombre de la canción y artista.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    bestseller: false,
+    seo: false
+  },
+
+  {
+    id: "1023",
+    name: "Cuadro Nuestros Momentos",
+    price: 67000,
+    salePrice: 47000,
+    category: "cuadros-parejas",
+    images: ["images/Parejas/M6/1023_Ikea_M6.png",  "images/MedidasCuadroIkea_23_32.png"],
+    description: "Hay momentos que merecen quedarse para siempre. Este cuadro personalizado reúne sus fotografías favoritas en un hermoso collage, acompañado de un mensaje especial que representa su historia. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 14 fotografías. \n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    bestseller: false,
+    seo: false
+  },
+
+  {
+    id: "1024",
+    name: "Cuadro TE AMO",
+    price: 67000,
+    salePrice: 47000,
+    category: "cuadros-parejas",
+    images: ["images/Parejas/M6/1024_Ikea_M6.png",  "images/MedidasCuadroIkea_23_32.png"],
+    description: "Inmortaliza los momentos más especiales de su historia de amor con este cuadro personalizado. Combina 4 fotografías favoritas con un diseño romántico y elegante, acompañado de la frase 'Te Amo' y una fecha importante para recordar siempre ese momento tan especial. ❤️\n\n📸 Para personalizarlo necesitamos:\n\n• 4 fotografías de la pareja.\n• Fecha especial.\n• Frase o dedicatoria (opcional).\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    bestseller: false,
+    seo: false
+  },
+
+  {
+    id: "1025",
+    name: "Cuadro Especial Cumpleaños",
+    price: 67000,
+    salePrice: 47000,
+    category: "cuadros-parejas",
+    images: ["images/Parejas/M6/1025_Ikea_M6.png",  "images/MedidasCuadroIkea_23_32.png"],
+    description: "Haz que su cumpleaños sea aún más especial con un regalo lleno de amor y gratitud. Este cuadro personalizado combina sus fotografías favoritas, un calendario con la fecha de cumpleaños y un mensaje dedicado a esa persona que siempre ha estado contigo. 💗🎂\n\n📸 Para personalizarlo necesitamos:\n\n• 11 fotografías.\n• Nombre o apodo de la persona.\n• Fecha de cumpleaños.\n• Mensaje o dedicatoria especial.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
+    bestseller: false,
+    seo: false
+  },
+
+  {
+    id: "1026",
+    name: "Cuadro Donde Nos Conocimos",
+    price: 67000,
+    salePrice: 47000,
+    category: "cuadros-parejas",
+    images: ["images/Parejas/M6/1026_Ikea_M6.png",  "images/MedidasCuadroIkea_23_32.png"],
+    description: "Toda gran historia tiene un lugar donde comienza. Inmortaliza ese sitio tan especial con este cuadro personalizado que representa el mapa del lugar donde se conocieron, acompañado de sus nombres, una fecha importante y un mensaje lleno de significado. ❤️📍\n\n📸 Para personalizarlo necesitamos:\n\n• Nombres de la pareja.\n• Fecha especial.\n• Lugar donde comenzó su historia.\n• Frase o dedicatoria personalizada.\n\n📏 Medidas: 23 × 32 cm\n⚒️ Materiales: Madera sintética y acrílico protector.\n🚚 Envío: 2 a 5 días hábiles.",
     bestseller: false,
     seo: false
   },
@@ -295,6 +355,7 @@ const PRODUCTS = [
     name: "Cuadro Para Mamá REF-01",
     
     price: 67000,
+    salePrice: 47000,
     seoTitle: "Cuadro personalizado para mamá con foto | Fika Store",
     seoDescription: "Regala a mamá un cuadro personalizado con su foto y nombre. Diseño especial de 24 x 33 cm, fabricado en madera sintética y acrílico protector. Envíos a Colombia.",
     
